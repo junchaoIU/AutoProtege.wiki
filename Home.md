@@ -6,16 +6,16 @@ AutoProtégé 的 wiki 中有各个函数的详细的使用方法、注意事项
 
 主要包括如下几个模块:
 
-## ontModel
-- oneClass
-- objectProperty
-- dataProperty
-- individual
-- generalAxioms
+## [ontModel](https://github.com/junchaoIU/AutoProtege/wiki/ontModel-说明文档)
+- [oneClass](https://github.com/junchaoIU/AutoProtege/wiki/ontModel-说明文档#oneClass)
+- [objectProperty](https://github.com/junchaoIU/AutoProtege/wiki/ontModel-说明文档#objectProperty)
+- [dataProperty](https://github.com/junchaoIU/AutoProtege/wiki/ontModel-说明文档#dataProperty)
+- [individual](https://github.com/junchaoIU/AutoProtege/wiki/ontModel-说明文档#individual)
+- [generalAxioms](https://github.com/junchaoIU/AutoProtege/wiki/ontModel-说明文档#generalAxioms)
 
-## ontTool
-- initial_owl
-- read_owl
-- split_owl
-- merge_owl
-- write_owl
+## [ontTool](https://github.com/junchaoIU/AutoProtege/wiki/ontTool-说明文档)
+- [initial_owl](https://github.com/junchaoIU/AutoProtege/wiki/ontTool-说明文档#initial_owl)
+- [read_owl](https://github.com/junchaoIU/AutoProtege/wiki/ontTool-说明文档#read_owl)
+- [split_owl](https://github.com/junchaoIU/AutoProtege/wiki/ontTool-说明文档#split_owl)
+- [merge_owl](https://github.com/junchaoIU/AutoProtege/wiki/ontTool-说明文档#merge_owl)
+- [write_owl](https://github.com/junchaoIU/AutoProtege/wiki/ontTool-说明文档#write_owl)
